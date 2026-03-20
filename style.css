@@ -1,0 +1,116 @@
+:root {
+    --azul-marino: #1a2a6c;
+    --azul-profundo: #2a5298;
+    --dorado-arena: #f39c12;
+    --blanco-cristal: rgba(255, 255, 255, 0.1);
+    --borde-cristal: rgba(255, 255, 255, 0.2);
+    --celeste: #00cfff;
+}
+
+body {
+    background: linear-gradient(135deg, var(--azul-marino) 0%, var(--azul-profundo) 100%) fixed;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.seccion-principal {
+    flex: 1;
+}
+
+.navbar-brand img {
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.05);
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: color 0.3s, border 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--dorado-arena) !important;
+}
+
+.nav-link.active {
+    color: var(--dorado-arena) !important;
+    border-bottom: 2px solid var(--dorado-arena);
+}
+
+.tarjeta-holliston {
+    background: var(--blanco-cristal);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--borde-cristal);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+}
+
+.entrada-estatica {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid var(--borde-cristal) !important;
+    color: white !important;
+}
+
+.entrada-estatica:focus {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 0 10px var(--dorado-arena);
+    border-color: var(--dorado-arena) !important;
+}
+
+option {
+    background-color: var(--azul-marino);
+    color: white;
+}
+
+.boton-enviar {
+    background-color: var(--dorado-arena);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.4s;
+}
+
+.boton-enviar:hover {
+    background-color: #e67e22;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(243, 156, 18, 0.4);
+}
+
+.pie-estatico {
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    border-top: 2px solid var(--dorado-arena);
+    padding: 25px 0;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.img-producto {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.celeste {
+    color: var(--celeste);
+}
+
+.body-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
